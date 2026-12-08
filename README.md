@@ -11,7 +11,7 @@ This repository contains the projects and tasks completed during the Web Develop
 ### Level 1 / Task 1: Landing Page
 
 - **Description:** A responsive, modern landing page designed using HTML, CSS, and JavaScript.
-- **Repository / Code:** [Task 1 Source Code](https://github.com/vikash-1681/OIBIP/tree/main/WebDev-L1-LandingPage)
+- **Repository / Code:** [Task 1 Source Code](https://github.com/vikash-1681/OIBSIP/tree/main/WebDev-L1-LandingPage)
 - **Live Demo:** [Task 1 Live Demo](https://vikash-1681.github.io/OIBSIP/WebDev-L1-LandingPage/)
 
 ### Level 1 / Task 2: Portfolio Website
@@ -38,5 +38,5 @@ This repository contains the projects and tasks completed during the Web Develop
 ## Author
 
 - **Name:** Vikas Singh
-- **LinkedIn:** [Vikas Singh](https://www.linkedin.com/in/vs4560/)
+- **LinkedIn:** [Vikas Singh](https://www.linkedin.com/in/)
 - **GitHub:** [GitHub Profile](https://github.com/vikash-1681)
