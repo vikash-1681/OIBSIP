@@ -11,20 +11,20 @@ This repository contains the projects and tasks completed during the Web Develop
 ### Level 1 / Task 1: Landing Page
 
 - **Description:** A responsive, modern landing page designed using HTML, CSS, and JavaScript.
-- **Repository / Code:** [Task 1 Source Code](https://github.com/vs4560/OIBSIP/tree/main/WebDev-L1-LandingPage)
-- **Live Demo:** [Task 1 Live Demo](https://vs4560.github.io/OIBSIP/WebDev-L1-LandingPage/)
+- **Repository / Code:** [Task 1 Source Code](https://github.com/vikash-1681/OIBIP/tree/main/WebDev-L1-LandingPage)
+- **Live Demo:** [Task 1 Live Demo](https://vikash-1681.github.io/OIBSIP/WebDev-L1-LandingPage/)
 
 ### Level 1 / Task 2: Portfolio Website
 
 - **Description:** A personal portfolio website highlighting bio, skill sets, project showcase, and a contact form.
-- **Repository / Code:** [Task 2 Source Code](https://github.com/vs4560/OIBSIP/tree/main/WebDev-L1-PersonalPortfolio)
-- **Live Demo:** [Task 2 Live Demo](https://vs4560.github.io/OIBSIP/WebDev-L1-PersonalPortfolio/)
+- **Repository / Code:** [Task 2 Source Code](https://github.com/vikash-1681/OIBSIP/tree/main/WebDev-L1-PersonalPortfolio)
+- **Live Demo:** [Task 2 Live Demo](https://vikash-1681.github.io/OIBSIP/WebDev-L1-PersonalPortfolio/)
 
 ### Level 1 / Task 3: Temperature Converter Website
 
 - **Description:** An interactive web tool to convert temperatures between Celsius, Fahrenheit, and Kelvin.
-- **Repository / Code:** [Task 3 Source Code](https://github.com/vs4560/OIBSIP/tree/main/WebDev-L1-TemperatureConverter)
-- **Live Demo:** [Task 3 Live Demo](https://vs4560.github.io/OIBSIP/WebDev-L1-TemperatureConverter/)
+- **Repository / Code:** [Task 3 Source Code](https://github.com/vikash-1681/OIBSIP/tree/main/WebDev-L1-TemperatureConverter)
+- **Live Demo:** [Task 3 Live Demo](https://vikash-1681.github.io/OIBSIP/WebDev-L1-TemperatureConverter/)
 
 ---
 
@@ -39,4 +39,4 @@ This repository contains the projects and tasks completed during the Web Develop
 
 - **Name:** Vikas Singh
 - **LinkedIn:** [Vikas Singh](https://www.linkedin.com/in/vs4560/)
-- **GitHub:** [GitHub Profile](https://github.com/vs4560)
+- **GitHub:** [GitHub Profile](https://github.com/vikash-1681)
