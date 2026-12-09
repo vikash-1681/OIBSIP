@@ -38,5 +38,5 @@ This repository contains the projects and tasks completed during the Web Develop
 ## Author
 
 - **Name:** Vikas Singh
-- **LinkedIn:** [Vikas Singh](https://www.linkedin.com/in/vikash-singh-137a54398/)
+- **LinkedIn:** [Vikash Singh](https://www.linkedin.com/in/vikash-singh-137a54398/)
 - **GitHub:** [GitHub Profile](https://github.com/vikash-1681)
